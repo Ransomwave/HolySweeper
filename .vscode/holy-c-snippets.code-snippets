@@ -1,0 +1,117 @@
+{
+  "HolyC U0 (void)": {
+    "prefix": "U0",
+    "body": "U0 ",
+    "description": "Zero-size void type",
+  },
+  "HolyC Integer Types": {
+    "prefix": "types",
+    "body": [
+      "I8  ${1:var}; // 8-bit signed",
+      "U8  ${2:var}; // 8-bit unsigned",
+      "I16 ${3:var}; // 16-bit signed",
+      "U16 ${4:var}; // 16-bit unsigned",
+      "I32 ${5:var}; // 32-bit signed",
+      "U32 ${6:var}; // 32-bit unsigned",
+      "I64 ${7:var}; // 64-bit signed",
+      "U64 ${8:var}; // 64-bit unsigned",
+      "F64 ${9:var}; // 64-bit float",
+    ],
+    "description": "All standard HolyC numeric types",
+  },
+  "U0 (void)": {
+    "prefix": "u0",
+    "body": "U0 $0",
+    "description": "Zero-size void type",
+  },
+  "I8 (char)": {
+    "prefix": "i8",
+    "body": "I8 $0",
+    "description": "8-bit signed integer",
+  },
+  "U8 (byte)": {
+    "prefix": "u8",
+    "body": "U8 $0",
+    "description": "8-bit unsigned integer",
+  },
+  "I16 (short)": {
+    "prefix": "i16",
+    "body": "I16 $0",
+    "description": "16-bit signed integer",
+  },
+  "U16": {
+    "prefix": "u16",
+    "body": "U16 $0",
+    "description": "16-bit unsigned integer",
+  },
+  "I32 (int)": {
+    "prefix": "i32",
+    "body": "I32 $0",
+    "description": "32-bit signed integer",
+  },
+  "U32": {
+    "prefix": "u32",
+    "body": "U32 $0",
+    "description": "32-bit unsigned integer",
+  },
+  "I64 (long)": {
+    "prefix": "i64",
+    "body": "I64 $0",
+    "description": "64-bit signed integer",
+  },
+  "U64": {
+    "prefix": "u64",
+    "body": "U64 $0",
+    "description": "64-bit unsigned integer",
+  },
+  "F64 (double)": {
+    "prefix": "f64",
+    "body": "F64 $0",
+    "description": "64-bit floating point",
+  },
+  "Bool": {
+    "prefix": "bool",
+    "body": "Bool $0",
+    "description": "Boolean type (usually I64 internally)",
+  },
+  "HolyC Main Function": {
+    "prefix": "main",
+    "body": ["U0 Main()", "{", "\t$0", "}", "Main;"],
+    "description": "Main function template with immediate execution",
+  },
+  "HolyC Print": {
+    "prefix": "Print",
+    "body": "Print(\"${1:%s}\\n\", ${2:args});",
+    "description": "Standard Print function",
+  },
+  "HolyC Implicit Print": {
+    "prefix": "str",
+    "body": "\"${1:Hello World}\\n\";",
+    "description": "HolyC feature: a bare string is automatically printed",
+  },
+  "HolyC If": {
+    "prefix": "if",
+    "body": ["if (${1:condition}) {", "\t$0", "}"],
+    "description": "If statement",
+  },
+  "HolyC For Loop": {
+    "prefix": "for",
+    "body": ["for (${1:i} = 0; ${1:i} < ${2:10}; ${1:i}++) {", "\t$0", "}"],
+    "description": "For loop",
+  },
+  "HolyC While Loop": {
+    "prefix": "while",
+    "body": ["while (${1:condition}) {", "\t$0", "}"],
+    "description": "While loop",
+  },
+  "HolyC ASM Block": {
+    "prefix": "asm",
+    "body": ["asm {", "\t$0", "}"],
+    "description": "Inline assembly block",
+  },
+  "HolyC Class": {
+    "prefix": "class",
+    "body": ["class ${1:MyClass} {", "\t$0", "};"],
+    "description": "Class definition",
+  },
+}
