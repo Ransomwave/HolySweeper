@@ -1,14 +1,20 @@
-U8 BoardSizeX = 10;
-U8 BoardSizeY = 10;
-U8 MineAmount = 10;
+#define true 1
+#define false 0
 
-U8 CHAR_MINE = '*';
-U8 CHAR_EMPTY = '_';
-U8 CHAR_HIDDEN = '#';
-
-U0 Main(I32 argc, U8 **argv)
+U0 Main()
 {
-  for (I8 i = 0; i < 10; ++i) {
-    "%d Hello, World!\n", i;
+  U8 BoardSizeX = 10;
+  U8 BoardSizeY = 10;
+  U8 MineAmount = 8;
+
+  U8 CHAR_MINE = '*';
+  U8 CHAR_EMPTY = '_';
+  U8 CHAR_HIDDEN = '#';
+
+  Bool GameRunning = true;
+
+  while (GameRunning) {
+    "Hello World\n";
+    GameRunning = false;
   }
 }
