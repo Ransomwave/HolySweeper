@@ -21,4 +21,5 @@ hcc -run main.hc
 
 ## What's Included in this repository
 
+- `/c/main.c`: Implementation of the game in C, from which I based the Holy C version.
 - [`.vscode/holy-c-snippets.code-snippets`](.vscode/holy-c-snippets.code-snippets): Since Holy C does not have an LSP, this file contains some useful snippets for working with Holy C in VS Code.
